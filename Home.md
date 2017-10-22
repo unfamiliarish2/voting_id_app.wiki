@@ -32,6 +32,7 @@ Projects
                 4. When signing up, should encourage a user to provide social media links, or references (from non-profits, etc), to help with vetting
                 5. Should we ask about political affiliation, and allow the user to mark a preference for only wanting to be helped by folks with similar affiliations? Is this a potentially dangerous direction to go in?
                 6. Do we want to offer Spanish-only stuff? (i.e. a translation of the site in Spanish) Would this also look like matching Spanish-speaking volunteers with askers? What else would this entail?
+                    1. Do we want to offer other languages? Which ones?
             2. Info about the orgs handling/helping with the vetting
             3. Helper/asker information, what type of help they need/have, location, times, how far they're willing to travel
             4. Vetting sub-tool shouldn't need extra classes/attributes, but should instead just read, filter, and display candidates to be vetted
